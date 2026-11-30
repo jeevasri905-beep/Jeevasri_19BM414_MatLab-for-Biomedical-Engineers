@@ -45,4 +45,13 @@ OUTPUT:
 
 
 ## FIGURE 3 - EEG POWER SPECTRAL DENSITY
-<img width="576" height="397" alt="image" src="https://github.com/user-attachments/assets/1195f4d4-af47-4130-bcd9-e1173a8bbab7" />
+<img width="776" height="633" alt="EXP2_FIG3" src="https://github.com/user-attachments/assets/a93cd617-bbdf-4011-9597-d4040c4c6f12" />
+
+## FIGURE 4 - ABSOLUTE EEG BAND POWER
+<img width="766" height="633" alt="EXP2_FIG4" src="https://github.com/user-attachments/assets/8c5efcdd-7d7d-4c5d-84f1-cfc83b0f4158" />
+
+## FIGURE 5 - RELATIVE EEG BAND POWER
+<img width="743" height="633" alt="EXP2_FIG5" src="https://github.com/user-attachments/assets/c75fe907-db5a-4470-98ec-249b5bfb3d24" />
+
+## RESULT:
+The experiment was successfully performed using MATLAB to analyse EEG frequency bands, calculate their absolute and relative power, and identify the dominant frequency band.
