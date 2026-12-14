@@ -1,4 +1,4 @@
-## Experiment 9
+## Experiment 9 : Simulink Model for Physiological Systems
 
 ## AIM 
 To create and simulate a simple closed-loop physiological system using Simulink. 
