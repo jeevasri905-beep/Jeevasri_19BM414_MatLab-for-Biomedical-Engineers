@@ -1,4 +1,4 @@
-## Experiment 8:
+## Experiment 8: Biomedical Data Visualisation
 
 ## AIM  
 To visualize biomedical measurements using multiple MATLAB graph types and calculate summary statistics. 
